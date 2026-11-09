@@ -33,6 +33,8 @@ I compare ARIMA and Support Vector Regression for weekly IDR/USD forecasting usi
 
 Sepanjang 2022 sampai 2023 The Fed menaikkan suku bunga berulang kali untuk menekan inflasi, dan rupiah melemah dari kisaran Rp14.000 ke Rp15.700 per dolar AS. Bagi perusahaan dengan kewajiban dalam dolar, pemerintah, maupun investor, kemampuan memperkirakan arah kurs beberapa minggu ke depan berpengaruh langsung pada keputusan lindung nilai dan anggaran.
 
+**Konteks bisnis.** Importir bahan baku, distributor barang impor, dan UMKM yang membeli stok dalam dolar dapat memakai forecast kurs mingguan untuk menjadwalkan pembelian valas, menyusun anggaran harga pokok, dan menentukan kapan harga jual perlu ditinjau. Pendekatan yang sama (pemilihan model runtun waktu, validasi kronologis, dan uji signifikansi antarmodel) juga berlaku untuk peramalan penjualan dan permintaan barang.
+
 Proyek ini menjawab empat pertanyaan:
 
 1. Bagaimana karakteristik data kurs IDR/USD mingguan periode Oktober 2021 sampai Oktober 2023?
